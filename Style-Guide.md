@@ -72,6 +72,31 @@ begin
 end Bar;
 ```
 
+### Combined
+
+
+```Ada
+procedure Foo (A : Natural;
+               B : Natural) with
+  Pre  => True,
+  Post => True
+is
+   <declarations>
+begin
+   <statements>
+end Bar;
+
+function Bar (A : Natural;
+              B : Natural) return Natural with
+  Pre  => True,
+  Post => True
+is
+   <declarations>
+begin
+   <statements>
+end Bar;
+```
+
 ## If-Conditions
 
 ### With one-line condition
