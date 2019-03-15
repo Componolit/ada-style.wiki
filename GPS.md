@@ -15,3 +15,4 @@
 - Stay on same line when inserting using 'p'
 - Block visual mode
 - Block insert
+- Use same selection for vim visual as for mouse
