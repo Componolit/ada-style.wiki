@@ -20,7 +20,7 @@
 
 ## Improvements of Search & Replace
 
-- [ ] always show last used replace expression
+- [x] always show last used replace expression
 - [x] allow to "replace all" with hotkey
 - [ ] search & replace in dock
 - [ ] show current selection on replace
