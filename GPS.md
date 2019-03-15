@@ -27,6 +27,9 @@
 
 ## Nice-to-have Features
 
+### Atom/Sublime Keyboard Shortcuts
+
 - [ ] use Ctrl+C to copy whole line at current cursor position if nothing selected
 - [ ] use Ctrl+X to cut whole line at current cursor position if nothing selected
+- [ ] use Ctrl+L to select whole line at current cursor position
 - [ ] move line up or down at current cursor position with Ctrl+Up or Ctrl-Down
