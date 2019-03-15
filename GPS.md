@@ -11,8 +11,8 @@
 ## Improvments of Vi(m) mode
 
 - [ ] open command line by pressing ':' in vim command mode
-- [ ] Yank with 'yy'
-- [ ] Stay on same line when inserting using 'p'
+- [x] Yank with 'yy'
+- [x] Stay on same line when inserting using 'p'
 - [ ] Block visual mode
 - [ ] Block insert
 - [ ] Use same selection for vim visual as for mouse
