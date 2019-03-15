@@ -17,3 +17,15 @@
 - [ ] Block insert
 - [ ] Use same selection for vim visual as for mouse
 - [ ] Replace more than one line in command mode
+
+## Improvements of Search & Replace
+
+- [ ] always show last used replace expression
+- [ ] allow to "replace all" with hotkey
+- [ ] search & replace in dock
+- [ ] show current selection on replace
+
+## Nice-to-have Features
+
+- [ ] use Ctrl+C to copy whole line at current cursor position if nothing selected
+- [ ] move line up or down at current cursor position with Ctrl+Up or Ctrl-Down
