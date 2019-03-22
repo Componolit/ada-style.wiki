@@ -101,6 +101,17 @@ function Bar (N : Natural) return Natural is
     Pre => N <= 42;
 ```
 
+## Types
+
+```Ada
+   type Foo_Record is
+      record
+         Bar : Natural;
+      end record
+     with
+       Convention => C;
+```
+
 ## If-Conditions
 
 ### With one-line condition
