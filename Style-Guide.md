@@ -1,6 +1,6 @@
 ## Package
 
-### Specification without aspects
+### Specification
 
 ```Ada
 package Foo is
@@ -8,17 +8,25 @@ package Foo is
 end Foo;
 ```
 
-### Specification with aspects
-
 ```Ada
 package Foo with
-   SPARK_Mode
+  SPARK_Mode
 is
    <declarations>
 end Foo;
 ```
 
 ### Body
+
+```Ada
+package body Foo with
+  SPARK_Mode
+is
+   <declarations>
+begin
+   <statements>
+end Foo;
+```
 
 ```Ada
 package body Foo is
@@ -30,26 +38,16 @@ end Foo;
 
 ## Subprograms
 
-### Specification with one-line parameters
-
-```Ada
-procedure Foo (A : Natural; B : Natural) with
-  Pre  => True,
-  Post => True;
-
-function Bar (A : Natural; B : Natural) return Natural with
-  Pre  => True,
-  Post => True;
-```
-
-### Specification with multi-line parameters
+### Specification
 
 ```Ada
 procedure Foo (A : Natural;
                B : Natural) with
   Pre  => True,
   Post => True;
+```
 
+```Ada
 function Bar (A : Natural;
               B : Natural) return Natural with
   Pre  => True,
@@ -64,16 +62,15 @@ procedure Foo is
 begin
    <statements>
 end Foo;
+```
 
+```Ada
 function Bar return <type_name> is
    <declarations>
 begin
    <statements>
 end Bar;
 ```
-
-### Combined
-
 
 ```Ada
 procedure Foo (A : Natural;
@@ -95,6 +92,13 @@ is
 begin
    <statements>
 end Bar;
+```
+
+```Ada
+function Bar (N : Natural) return Natural is
+  (N + 1)
+  with
+    Pre => N <= 42;
 ```
 
 ## If-Conditions
