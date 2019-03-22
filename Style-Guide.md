@@ -123,3 +123,15 @@ then
    <statements>
 end if;
 ```
+
+## Declarations
+
+```Ada
+procedure Foo (Buffer_Address : System.Address; Buffer_Length : Interfaces.C.Size_T)
+is
+   Buffer : Array_Type (Index_Type'First ..Index_Type'First + Length_Type (Buffer_Length) - 1) with
+     Address => Buffer_Address;
+begin
+   <statements
+end Foo;
+```
