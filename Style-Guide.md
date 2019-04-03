@@ -86,16 +86,6 @@ begin
 end Foo;
 ```
 
-#### Function
-
-```Ada
-function Bar return <type_name> is
-   <declarations>
-begin
-   <statements>
-end Bar;
-```
-
 ```Ada
 procedure Foo (A : Natural;
                B : Natural) with
@@ -107,6 +97,19 @@ begin
    <statements>
 end Bar;
 
+```
+
+#### Function
+
+```Ada
+function Bar return <type_name> is
+   <declarations>
+begin
+   <statements>
+end Bar;
+```
+
+```Ada
 function Bar (A : Natural;
               B : Natural) return Natural with
   Pre  => True,
