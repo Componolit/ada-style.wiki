@@ -137,6 +137,41 @@ then
 end if;
 ```
 
+### If-expressions
+
+```Ada
+(if <condition> then <expression> else <expression>)
+```
+
+If `<condition>` or one of the `<expression>`s do not fit onto one line:
+
+```Ada
+(if <condition>
+ then <expression>
+ else <expression>)
+```
+
+### Case-expressions
+
+```Ada
+(case <selector>
+ when <alternative> => <expression>,
+ when <alternative> => <expression>,
+ when others        => <expression>)
+```
+
+If at least one `<expression>` does not fit onto the line, *all* lines are wrapped and arrows are *not* aligned:
+
+```Ada
+(case <selector>
+ when <alternative> =>
+    <expression>,
+ when <alternative> =>
+    <expression>,
+ when others =>
+    <expression>)
+```
+
 ## Declarations
 
 ```Ada
