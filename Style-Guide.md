@@ -1,3 +1,5 @@
+# Syntax
+
 ## Package
 
 ### Specification
@@ -143,6 +145,12 @@ is
    Buffer : Array_Type (Index_Type'First ..Index_Type'First + Length_Type (Buffer_Length) - 1) with
      Address => Buffer_Address;
 begin
-   <statements
+   <statements>
 end Foo;
 ```
+
+# Semantics
+
+## Use-clauses
+
+Use clauses for packages are *not* permitted. Use clauses for types should be as limited in scope as feasible.
