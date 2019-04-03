@@ -42,12 +42,16 @@ end Foo;
 
 ### Specification
 
+#### Procedure
+
 ```Ada
 procedure Foo (A : Natural;
                B : Natural) with
   Pre  => True,
   Post => True;
 ```
+
+#### Function
 
 ```Ada
 function Bar (A : Natural;
@@ -56,7 +60,23 @@ function Bar (A : Natural;
   Post => True;
 ```
 
+#### Operator
+
+```Ada
+function "+" (Left, Right : Integer) return Integer with
+   Pre  => True,
+   Post => True;
+```
+
+```Ada
+function "+" (Left : Integer; Right : Boolean) return Integer with
+   Pre  => True,
+   Post => True;
+```
+
 ### Body
+
+#### Procedure
 
 ```Ada
 procedure Foo is
@@ -65,6 +85,8 @@ begin
    <statements>
 end Foo;
 ```
+
+#### Function
 
 ```Ada
 function Bar return <type_name> is
