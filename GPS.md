@@ -22,7 +22,7 @@
 
 - [x] always show last used replace expression
 - [x] allow to "replace all" with hotkey
-- [ ] search & replace in dock
+- [x] search & replace in dock (this is possible by selecting "Unfloat" in the search dialogs hamburger menu)
 - [ ] show current selection on replace
 
 ## Nice-to-have Features
