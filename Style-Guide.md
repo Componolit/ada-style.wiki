@@ -1,5 +1,16 @@
 # Syntax
 
+## Identifiers
+
+### Casing
+
+Identifiers use `Mixed_Case_With_Underscores`. Acronyms remain upper case:
+
+```Ada
+Variable_Name : Integer;
+Variable_With_TLA : Integer;
+```
+
 ## Package
 
 ### Specification
